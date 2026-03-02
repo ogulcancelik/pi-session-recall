@@ -1,0 +1,36 @@
+{
+  "name": "@ogulcancelik/pi-session-recall",
+  "version": "1.0.0",
+  "description": "Search and query past pi sessions. Recall previous conversations on demand.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "session-recall",
+    "session-search",
+    "conversation-history"
+  ],
+  "author": "Can Celik",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ogulcancelik/pi-session-recall.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ogulcancelik/pi-session-recall/issues"
+  },
+  "homepage": "https://github.com/ogulcancelik/pi-session-recall#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "pi": {
+    "extensions": [
+      "./session-recall.ts"
+    ]
+  },
+  "files": [
+    "session-recall.ts",
+    "README.md",
+    "LICENSE"
+  ]
+}
