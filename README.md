@@ -56,7 +56,7 @@ If no model is configured (or the configured model isn't available), it falls ba
 ## Requirements
 
 - [pi](https://github.com/badlogic/pi-mono) v0.40+
-- [ripgrep](https://github.com/BurntSushi/ripgrep) (`rg`) — used for fast session search
+- [ripgrep](https://github.com/BurntSushi/ripgrep) (`rg`) — recommended for fast search, falls back to `grep` or Node-native scan
 
 ## License
 
